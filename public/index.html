@@ -11,8 +11,8 @@
   <meta property="og:image" content="https://brand.biribi.net/assets/logos/biribi-logo-400.png">
   <link rel="canonical" href="https://brand.biribi.net/">
   <link rel="icon" href="./assets/logos/biribi-logo-200.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=6">
-  <script type="module" src="./site.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=7">
+  <script type="module" src="./site.js?v=2"></script>
   <title>Biribi Brand &amp; Media Kit</title>
 </head>
 <body>
@@ -117,42 +117,48 @@
     <section id="referral" class="section" aria-labelledby="referral-title">
       <div class="section-heading">
         <h2 id="referral-title">Your referral link</h2>
-        <p>Four steps on biribi.net. No signup form.</p>
+        <p>Copy the Play link, then replace <code>YOUR_WALLET</code>.</p>
+      </div>
+
+      <div class="referral-copy-panel">
+        <div class="referral-copy-heading">
+          <h3>Play referral link</h3>
+          <p>Friends land on the roulette table. Paste your wallet address over <code>YOUR_WALLET</code>.</p>
+        </div>
+        <div class="referral-copy-row">
+          <code id="play-referral-link" class="referral-copy-value">https://biribi.net/play?ref=YOUR_WALLET</code>
+          <button class="button primary referral-copy-button" type="button" data-copy="https://biribi.net/play?ref=YOUR_WALLET" aria-label="Copy Play referral link template">Copy Play link</button>
+        </div>
+        <p class="referral-copy-hint">Example after you edit it: <code>https://biribi.net/play?ref=0x1234…abcd</code></p>
       </div>
 
       <ol class="referral-steps">
         <li class="referral-step">
           <span class="referral-step-num" aria-hidden="true">1</span>
           <div>
-            <h3>Open Referral</h3>
-            <p>Go to <a href="https://biribi.net/referral">biribi.net/referral</a>.</p>
+            <h3>Copy the Play link</h3>
+            <p>Use the button above. It already points to <code>/play</code>.</p>
           </div>
         </li>
         <li class="referral-step">
           <span class="referral-step-num" aria-hidden="true">2</span>
           <div>
-            <h3>Connect your wallet</h3>
-            <p>Your wallet address becomes the <code>?ref=</code> value. No account to create.</p>
+            <h3>Replace YOUR_WALLET</h3>
+            <p>Paste your full Arbitrum wallet address, starting with <code>0x</code>.</p>
           </div>
         </li>
         <li class="referral-step">
           <span class="referral-step-num" aria-hidden="true">3</span>
           <div>
-            <h3>Pick a landing page</h3>
-            <p>Optional. Choose where friends arrive first, and which language they see.</p>
-            <ul class="referral-destinations" aria-label="Landing pages">
-              <li><strong>Home</strong><span>Discover Biribi</span></li>
-              <li><strong>Play</strong><span>Roulette table</span></li>
-              <li><strong>Stake</strong><span>Bankroll vaults</span></li>
-              <li><strong>Jackpot</strong><span>BRB pool</span></li>
-            </ul>
+            <h3>Share the finished URL</h3>
+            <p>Keep every character after <code>?ref=</code>. Do not shorten the address.</p>
           </div>
         </li>
         <li class="referral-step">
           <span class="referral-step-num" aria-hidden="true">4</span>
           <div>
-            <h3>Copy and share</h3>
-            <p>Copy the link, download the QR, or post with the promo kit. Keep the full URL intact.</p>
+            <h3>Or build it in the app</h3>
+            <p>Connect a wallet on <a href="https://biribi.net/referral">biribi.net/referral</a> to copy a ready-made link.</p>
           </div>
         </li>
       </ol>
@@ -160,9 +166,9 @@
       <figure class="referral-anatomy" aria-labelledby="anatomy-title">
         <figcaption id="anatomy-title">What the link looks like</figcaption>
         <div class="referral-url" role="img" aria-label="Example referral URL broken into site, landing page, and wallet address">
-          <span class="url-part site"><span class="url-label">Site</span><code>https://biribi.net</code></span><span class="url-part path"><span class="url-label">Landing</span><code>/play</code></span><span class="url-part query"><span class="url-label">Your wallet</span><code>?ref=0xYourWallet…</code></span>
+          <span class="url-part site"><span class="url-label">Site</span><code>https://biribi.net</code></span><span class="url-part path"><span class="url-label">Landing</span><code>/play</code></span><span class="url-part query"><span class="url-label">Your wallet</span><code>?ref=YOUR_WALLET</code></span>
         </div>
-        <p class="referral-anatomy-note">Home links omit the path: <code>https://biribi.net/?ref=0xYourWallet…</code></p>
+        <p class="referral-anatomy-note">Other landings work the same way: <code>/stake</code>, <code>/jackpot</code>, or home with no path.</p>
       </figure>
 
       <div class="referral-notes">
@@ -171,7 +177,7 @@
       </div>
 
       <div class="actions">
-        <a class="button primary" href="https://biribi.net/referral">Get your referral link</a>
+        <button class="button primary" type="button" data-copy="https://biribi.net/play?ref=YOUR_WALLET">Copy Play link</button>
         <a class="button" href="https://biribi.net/referral#referral-invite">Open invitation tools</a>
       </div>
     </section>
