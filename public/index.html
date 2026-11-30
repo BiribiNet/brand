@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0d0f">
-  <meta name="description" content="Official Biribi logos, product screenshots, project descriptions and Arbitrum One contract references.">
+  <meta name="description" content="Official Biribi logos, product screenshots, referral link setup, project descriptions and Arbitrum One contract references.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Biribi Brand & Media Kit">
-  <meta property="og:description" content="Official Biribi artwork, product screenshots and onchain references.">
+  <meta property="og:description" content="Official Biribi artwork, product screenshots, referral setup and onchain references.">
   <meta property="og:image" content="https://brand.biribi.net/assets/logos/biribi-logo-400.png">
   <link rel="canonical" href="https://brand.biribi.net/">
   <link rel="icon" href="./assets/logos/biribi-logo-200.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=5">
+  <link rel="stylesheet" href="./styles.css?v=6">
   <script type="module" src="./site.js"></script>
   <title>Biribi Brand &amp; Media Kit</title>
 </head>
@@ -21,6 +21,7 @@
     <a class="brand" href="./" aria-label="Biribi brand kit home"><img src="./assets/logos/biribi-chip-white.svg" width="29" height="29" alt=""><span>biribi<small>.net</small></span></a>
     <nav aria-label="Sections">
       <a href="#assets">Assets</a>
+      <a href="#referral">Referral</a>
       <a href="#about">About</a>
       <a href="#contracts">Contracts</a>
       <a href="#docs">Docs</a>
@@ -110,6 +111,68 @@
         <article class="shot"><a href="./assets/screenshots/biribi-home-2026-10-21.jpg" aria-label="View full-size homepage screenshot"><img src="./assets/screenshots/biribi-home-2026-10-21.jpg" alt="Biribi homepage with roulette and bankroll cards" width="1280" height="720" loading="lazy"></a><div class="asset-info"><h3>Homepage</h3><a href="./assets/screenshots/biribi-home-2026-10-21.jpg" download>Download JPG</a></div></article>
         <article class="shot"><a href="./assets/screenshots/biribi-play-2026-10-21.jpg" aria-label="View full-size roulette screenshot"><img src="./assets/screenshots/biribi-play-2026-10-21.jpg" alt="Biribi roulette table and betting controls" width="1280" height="720" loading="lazy"></a><div class="asset-info"><h3>Roulette</h3><a href="./assets/screenshots/biribi-play-2026-10-21.jpg" download>Download JPG</a></div></article>
         <article class="shot"><a href="./assets/screenshots/biribi-stake-2026-10-21.jpg" aria-label="View full-size bankroll screenshot"><img src="./assets/screenshots/biribi-stake-2026-10-21.jpg" alt="Biribi bankroll liquidity interface" width="1280" height="720" loading="lazy"></a><div class="asset-info"><h3>Bankroll vaults</h3><a href="./assets/screenshots/biribi-stake-2026-10-21.jpg" download>Download JPG</a></div></article>
+      </div>
+    </section>
+
+    <section id="referral" class="section" aria-labelledby="referral-title">
+      <div class="section-heading">
+        <h2 id="referral-title">Your referral link</h2>
+        <p>Four steps on biribi.net. No signup form.</p>
+      </div>
+
+      <ol class="referral-steps">
+        <li class="referral-step">
+          <span class="referral-step-num" aria-hidden="true">1</span>
+          <div>
+            <h3>Open Referral</h3>
+            <p>Go to <a href="https://biribi.net/referral">biribi.net/referral</a>.</p>
+          </div>
+        </li>
+        <li class="referral-step">
+          <span class="referral-step-num" aria-hidden="true">2</span>
+          <div>
+            <h3>Connect your wallet</h3>
+            <p>Your wallet address becomes the <code>?ref=</code> value. No account to create.</p>
+          </div>
+        </li>
+        <li class="referral-step">
+          <span class="referral-step-num" aria-hidden="true">3</span>
+          <div>
+            <h3>Pick a landing page</h3>
+            <p>Optional. Choose where friends arrive first, and which language they see.</p>
+            <ul class="referral-destinations" aria-label="Landing pages">
+              <li><strong>Home</strong><span>Discover Biribi</span></li>
+              <li><strong>Play</strong><span>Roulette table</span></li>
+              <li><strong>Stake</strong><span>Bankroll vaults</span></li>
+              <li><strong>Jackpot</strong><span>BRB pool</span></li>
+            </ul>
+          </div>
+        </li>
+        <li class="referral-step">
+          <span class="referral-step-num" aria-hidden="true">4</span>
+          <div>
+            <h3>Copy and share</h3>
+            <p>Copy the link, download the QR, or post with the promo kit. Keep the full URL intact.</p>
+          </div>
+        </li>
+      </ol>
+
+      <figure class="referral-anatomy" aria-labelledby="anatomy-title">
+        <figcaption id="anatomy-title">What the link looks like</figcaption>
+        <div class="referral-url" role="img" aria-label="Example referral URL broken into site, landing page, and wallet address">
+          <span class="url-part site"><span class="url-label">Site</span><code>https://biribi.net</code></span><span class="url-part path"><span class="url-label">Landing</span><code>/play</code></span><span class="url-part query"><span class="url-label">Your wallet</span><code>?ref=0xYourWallet…</code></span>
+        </div>
+        <p class="referral-anatomy-note">Home links omit the path: <code>https://biribi.net/?ref=0xYourWallet…</code></p>
+      </figure>
+
+      <div class="referral-notes">
+        <p><strong>Browser first, then onchain.</strong> Opening the link saves the invitation in the guest’s browser. The contract confirms the referral during an eligible action.</p>
+        <p><strong>Eligible bets earn BRBR.</strong> A visit or a staking deposit alone does not guarantee a reward. Earned referral activity also counts toward BRBpoints. BRBR is not cash income, equity, or a revenue share.</p>
+      </div>
+
+      <div class="actions">
+        <a class="button primary" href="https://biribi.net/referral">Get your referral link</a>
+        <a class="button" href="https://biribi.net/referral#referral-invite">Open invitation tools</a>
       </div>
     </section>
 

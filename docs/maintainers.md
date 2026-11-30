@@ -12,6 +12,7 @@ From the repository root, run `python3 -m http.server 4173 --bind 127.0.0.1 --di
 - Product screenshots, wheel artwork, fonts and color tokens come from the Biribi frontend. The hero wheel is a static render of the homepage wheel in its idle state. The screenshots are dated October 21, 2026.
 - The contract table and JSON contain the eight addresses shared by the [public deployment manifest](https://biribi.net/.well-known/dapp-manifest.json) and the contracts checkout. Update the page and JSON together when addresses change, then refresh the bundled JSON in `public/assets/biribi-media-kit.zip`. The full deployment references are linked from the site.
 - The current [game rules](https://biribi.net/biribi-rules), [whitepaper](https://biribi.net/whitepaper), and [onchain evidence](https://biribi.net/infrastructure) are maintained on Biribi.net.
+- The `#referral` section mirrors the live invitation flow on [biribi.net/referral](https://biribi.net/referral): wallet → optional landing/language → copy `?ref=<address>`. Keep reward wording aligned with the product (eligible bets earn BRBR; visits alone do not; BRBR is not cash income). Update landing labels if destinations change in `lib/referral.ts`.
 
 ## GitHub Pages
 
